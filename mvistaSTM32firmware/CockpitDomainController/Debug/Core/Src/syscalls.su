@@ -1,0 +1,9 @@
+../Core/Src/syscalls.c:6:5:_close	16	static
+../Core/Src/syscalls.c:7:5:_fstat	16	static
+../Core/Src/syscalls.c:8:5:_isatty	16	static
+../Core/Src/syscalls.c:9:5:_lseek	24	static
+../Core/Src/syscalls.c:10:5:_read	24	static
+../Core/Src/syscalls.c:11:5:_write	24	static
+../Core/Src/syscalls.c:12:5:_getpid	4	static
+../Core/Src/syscalls.c:13:5:_kill	16	static
+../Core/Src/syscalls.c:14:6:_exit	16	static

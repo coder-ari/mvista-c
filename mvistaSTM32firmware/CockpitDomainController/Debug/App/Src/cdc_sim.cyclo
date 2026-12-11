@@ -1,0 +1,15 @@
+../App/Src/cdc_sim.c:28:13:in_win	3
+../App/Src/cdc_sim.c:29:13:crossed	3
+../App/Src/cdc_sim.c:32:13:scenario_inputs	22
+../App/Src/cdc_sim.c:86:16:slew	6
+../App/Src/cdc_sim.c:96:16:pick_gear	12
+../App/Src/cdc_sim.c:116:16:gear_ratio	8
+../App/Src/cdc_sim.c:126:13:reset_state	2
+../App/Src/cdc_sim.c:137:13:fill_out	5
+../App/Src/cdc_sim.c:166:6:cdc_sim_init	1
+../App/Src/cdc_sim.c:179:6:cdc_sim_set_scenario	2
+../App/Src/cdc_sim.c:191:6:cdc_sim_start	1
+../App/Src/cdc_sim.c:192:6:cdc_sim_stop	1
+../App/Src/cdc_sim.c:194:6:cdc_sim_set_speed_target	3
+../App/Src/cdc_sim.c:206:22:cdc_sim_get_out	1
+../App/Src/cdc_sim.c:208:6:cdc_sim_step	22

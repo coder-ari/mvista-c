@@ -1,0 +1,15 @@
+{
+  "profile_name": "Generic 1000cc Sport Motorcycle",
+  "speedometer_max_kph": 300,
+  "demo_speed_max_kph": 220,
+  "engine_rpm_max": 15000,
+  "idle_rpm": 1200,
+  "shift_advisory_rpm": 11500,
+  "redline_rpm": 12500,
+  "fuel_capacity_litres": 17,
+  "initial_fuel_percent": 72,
+  "initial_engine_temperature_c": 89,
+  "nominal_battery_voltage": 13.9,
+  "gear_count": 6,
+  "ride_modes": ["SPORT", "ROAD", "RAIN"]
+}

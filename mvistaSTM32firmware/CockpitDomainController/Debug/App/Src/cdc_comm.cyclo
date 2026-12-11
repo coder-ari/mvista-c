@@ -1,0 +1,16 @@
+../App/Src/cdc_comm.c:81:24:now_ms	1
+../App/Src/cdc_comm.c:86:6:cdc_comm_init	1
+../App/Src/cdc_comm.c:92:6:cdc_comm_get_stats	1
+../App/Src/cdc_comm.c:109:6:cdc_comm_request_extra	4
+../App/Src/cdc_comm.c:120:13:push_resp	2
+../App/Src/cdc_comm.c:132:13:build_frame	9
+../App/Src/cdc_comm.c:205:13:select_pending	10
+../App/Src/cdc_comm.c:246:13:send_selected	2
+../App/Src/cdc_comm.c:254:13:tx_service	6
+../App/Src/cdc_comm.c:280:16:validate_and_post_command	12
+../App/Src/cdc_comm.c:299:13:process_rx	15
+../App/Src/cdc_comm.c:350:13:on_frame	1
+../App/Src/cdc_comm.c:358:13:on_reject	7
+../App/Src/cdc_comm.c:393:13:rx_service	4
+../App/Src/cdc_comm.c:408:13:service_host_timeout	3
+../App/Src/cdc_comm.c:419:6:cdc_comm_task	3

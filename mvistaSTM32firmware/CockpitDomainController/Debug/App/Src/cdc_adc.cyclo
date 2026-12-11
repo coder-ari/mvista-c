@@ -1,0 +1,7 @@
+../App/Src/cdc_adc.c:8:6:cdc_adc_raw_valid	1
+../App/Src/cdc_adc.c:13:10:cdc_adc_raw_to_battery_mv	2
+../App/Src/cdc_adc.c:21:10:cdc_adc_raw_to_fuel_pm	2
+../App/Src/cdc_adc.c:29:6:cdc_adc_ma_reset	1
+../App/Src/cdc_adc.c:34:10:cdc_adc_ma_push	2
+../App/Src/cdc_adc.c:47:6:cdc_adc_health_init	1
+../App/Src/cdc_adc.c:52:6:cdc_adc_health_report	4

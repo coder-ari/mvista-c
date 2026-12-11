@@ -1,0 +1,7 @@
+C:/Users/garit/Downloads/CockpitDomainController-adc/CockpitDomainController/App/Inc/cdc_protocol.h:224:24:cdc_get_u16	1
+../App/Src/cdc_stream_parser.c:12:6:cdc_stream_init	1
+../App/Src/cdc_stream_parser.c:17:6:cdc_stream_reset	2
+../App/Src/cdc_stream_parser.c:25:13:prefix_ok	9
+../App/Src/cdc_stream_parser.c:36:13:fill_reject_info	3
+../App/Src/cdc_stream_parser.c:46:13:drop_and_resync	4
+../App/Src/cdc_stream_parser.c:57:6:cdc_stream_feed	15

@@ -1,0 +1,204 @@
+build=/home/claude/verify/mvista-c/build python=/usr/bin/python3.12
+PASS  [1_pairing_waiting] backend advertising 'MVistaPi' via fake BlueZ (1.2s after app start)
+PASS  [1_pairing_waiting] screenshot written (1_pairing_waiting.png)
+--- app output [1_pairing_waiting] ---
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
+mvista.backend: backend state: "starting"
+mvista.backend: starting: /usr/bin/python3.12 -u /home/claude/verify/mvista-c/build/backend/backend_service.py --link-factory mock_stm32_link:create
+mvista.backend: backend ready, pid 2690
+mvista.backend: backend state: "running"
+mvista.backend: BLE starting connected false subscribed false  
+mvista.backend: STM32 telemetry CONNECTED
+mvista.backend: [py] 2026-12-11 10:17:34,773 WARNING cockpit.backend: USING TEST LINK FACTORY mock_stm32_link:create - NOT REAL HARDWARE
+mvista.backend: [py] 2026-12-11 10:17:34,796 INFO cockpit.ble: BLE state=starting connected=False subscribed=False phone=-
+mvista.backend: [py] 2026-12-11 10:17:34,796 INFO cockpit.ble: bluetoothd present (:1.0)
+mvista.backend: [py] 2026-12-11 10:17:34,798 INFO cockpit.uart: UART link worker started (mock)
+mvista.backend: [py] 2026-12-11 10:17:34,798 INFO cockpit.backend: UART link worker started
+mvista.backend: [py] 2026-12-11 10:17:34,799 WARNING cockpit.backend: STM32 link CONNECTED
+mvista.backend: BLE advertising connected false subscribed false  
+mvista.backend: [py] 2026-12-11 10:17:35,101 INFO cockpit.ble: GATT application registered on /org/bluez/hci0
+mvista.backend: [py] 2026-12-11 10:17:35,103 INFO cockpit.ble: advertising as 'MVistaPi' service=12345678-1234-5678-1234-56789abcdef0 (full packet)
+mvista.backend: [py] 2026-12-11 10:17:35,103 INFO cockpit.ble: BLE state=advertising connected=False subscribed=False phone=-
+mvista.backend: backend state: "stopping"
+mvista.backend: [py] 2026-12-11 10:17:38,296 INFO cockpit.uart: UART link worker stopped
+mvista.backend: [py] 2026-12-11 10:17:38,318 INFO cockpit.ble: BLE state=unavailable connected=False subscribed=False phone=- stopped
+mvista.backend: BLE unavailable connected false subscribed false  stopped
+mvista.backend: [py] 2026-12-11 10:17:38,518 INFO cockpit.backend: backend stopped
+mvista.backend: backend state: "stopped"
+
+PASS  [2_pairing_phone_connected] backend advertising 'MVistaPi' via fake BlueZ (0.5s after app start)
+PASS  [2_pairing_phone_connected] screenshot written (2_pairing_phone_connected.png)
+--- app output [2_pairing_phone_connected] ---
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
+mvista.backend: backend state: "starting"
+mvista.backend: starting: /usr/bin/python3.12 -u /home/claude/verify/mvista-c/build/backend/backend_service.py --link-factory mock_stm32_link:create
+mvista.backend: backend ready, pid 2707
+mvista.backend: backend state: "running"
+mvista.backend: STM32 telemetry CONNECTED
+mvista.backend: BLE starting connected false subscribed false  
+mvista.backend: [py] 2026-12-11 10:17:38,791 WARNING cockpit.backend: USING TEST LINK FACTORY mock_stm32_link:create - NOT REAL HARDWARE
+mvista.backend: [py] 2026-12-11 10:17:38,814 INFO cockpit.uart: UART link worker started (mock)
+mvista.backend: [py] 2026-12-11 10:17:38,815 INFO cockpit.backend: UART link worker started
+mvista.backend: [py] 2026-12-11 10:17:38,815 WARNING cockpit.backend: STM32 link CONNECTED
+mvista.backend: [py] 2026-12-11 10:17:38,816 INFO cockpit.ble: BLE state=starting connected=False subscribed=False phone=-
+mvista.backend: [py] 2026-12-11 10:17:38,817 INFO cockpit.ble: bluetoothd present (:1.0)
+mvista.backend: BLE advertising connected false subscribed false  
+mvista.backend: [py] 2026-12-11 10:17:39,124 INFO cockpit.ble: GATT application registered on /org/bluez/hci0
+mvista.backend: [py] 2026-12-11 10:17:39,126 INFO cockpit.ble: advertising as 'MVistaPi' service=12345678-1234-5678-1234-56789abcdef0 (full packet)
+mvista.backend: [py] 2026-12-11 10:17:39,126 INFO cockpit.ble: BLE state=advertising connected=False subscribed=False phone=-
+mvista.backend: BLE connected connected true subscribed false Pixel 8 
+mvista.backend: [py] 2026-12-11 10:17:39,138 INFO cockpit.ble: BLE state=connected connected=True subscribed=False phone=Pixel 8
+mvista.backend: backend state: "stopping"
+mvista.backend: [py] 2026-12-11 10:17:42,285 INFO cockpit.uart: UART link worker stopped
+mvista.backend: [py] 2026-12-11 10:17:42,324 INFO cockpit.ble: BLE state=unavailable connected=False subscribed=False phone=Pixel 8 stopped
+mvista.backend: BLE unavailable connected false subscribed false Pixel 8 stopped
+mvista.backend: [py] 2026-12-11 10:17:42,525 INFO cockpit.backend: backend stopped
+mvista.backend: backend state: "stopped"
+
+PASS  [3_cockpit_waiting_for_navigation] backend advertising 'MVistaPi' via fake BlueZ (0.5s after app start)
+PASS  [3_cockpit_waiting_for_navigation] screenshot written (3_cockpit_waiting_for_navigation.png)
+--- app output [3_cockpit_waiting_for_navigation] ---
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
+mvista.backend: backend state: "starting"
+mvista.backend: starting: /usr/bin/python3.12 -u /home/claude/verify/mvista-c/build/backend/backend_service.py --link-factory mock_stm32_link:create
+mvista.backend: backend ready, pid 2724
+mvista.backend: backend state: "running"
+mvista.backend: BLE starting connected false subscribed false  
+mvista.backend: STM32 telemetry CONNECTED
+mvista.backend: [py] 2026-12-11 10:17:42,808 WARNING cockpit.backend: USING TEST LINK FACTORY mock_stm32_link:create - NOT REAL HARDWARE
+mvista.backend: [py] 2026-12-11 10:17:42,831 INFO cockpit.ble: BLE state=starting connected=False subscribed=False phone=-
+mvista.backend: [py] 2026-12-11 10:17:42,831 INFO cockpit.ble: bluetoothd present (:1.0)
+mvista.backend: [py] 2026-12-11 10:17:42,834 INFO cockpit.uart: UART link worker started (mock)
+mvista.backend: [py] 2026-12-11 10:17:42,834 INFO cockpit.backend: UART link worker started
+mvista.backend: BLE advertising connected false subscribed false  
+mvista.backend: [py] 2026-12-11 10:17:43,135 INFO cockpit.ble: GATT application registered on /org/bluez/hci0
+mvista.backend: [py] 2026-12-11 10:17:43,136 INFO cockpit.ble: advertising as 'MVistaPi' service=12345678-1234-5678-1234-56789abcdef0 (full packet)
+mvista.backend: [py] 2026-12-11 10:17:43,136 INFO cockpit.ble: BLE state=advertising connected=False subscribed=False phone=-
+mvista.backend: BLE connected connected true subscribed false Pixel 8 
+mvista.backend: BLE ready connected true subscribed true Pixel 8 
+mvista.backend: [py] 2026-12-11 10:17:43,155 INFO cockpit.ble: BLE state=connected connected=True subscribed=False phone=Pixel 8
+mvista.backend: [py] 2026-12-11 10:17:43,156 INFO cockpit.ble: vehicle notifications ENABLED by DC:A6:32:12:34:56
+mvista.backend: [py] 2026-12-11 10:17:43,157 INFO cockpit.ble: BLE state=ready connected=True subscribed=True phone=Pixel 8
+mvista.backend: backend state: "stopping"
+mvista.backend: [py] 2026-12-11 10:17:48,786 INFO cockpit.uart: UART link worker stopped
+mvista.backend: [py] 2026-12-11 10:17:48,816 INFO cockpit.ble: BLE state=unavailable connected=False subscribed=False phone=Pixel 8 stopped
+mvista.backend: BLE unavailable connected false subscribed false Pixel 8 stopped
+mvista.backend: [py] 2026-12-11 10:17:49,017 INFO cockpit.backend: backend stopped
+mvista.backend: backend state: "stopped"
+
+PASS  [4_cockpit_live_navigation] backend advertising 'MVistaPi' via fake BlueZ (0.5s after app start)
+PASS  [ready_with_nav] BLE vehicle notification carries STM32 mock telemetry: {'type': 'vehicle_data', 'speed_kmh': 51.0, 'fuel_percent': 80.0, 'battery_voltage': 13.8, 'stm32_connected': True, 'stale': False}
+PASS  [4_cockpit_live_navigation] screenshot written (4_cockpit_live_navigation.png)
+--- app output [4_cockpit_live_navigation] ---
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
+mvista.backend: backend state: "starting"
+mvista.backend: starting: /usr/bin/python3.12 -u /home/claude/verify/mvista-c/build/backend/backend_service.py --link-factory mock_stm32_link:create
+mvista.backend: backend ready, pid 2741
+mvista.backend: backend state: "running"
+mvista.backend: STM32 telemetry CONNECTED
+mvista.backend: BLE starting connected false subscribed false  
+mvista.backend: [py] 2026-12-11 10:17:49,287 WARNING cockpit.backend: USING TEST LINK FACTORY mock_stm32_link:create - NOT REAL HARDWARE
+mvista.backend: [py] 2026-12-11 10:17:49,307 INFO cockpit.uart: UART link worker started (mock)
+mvista.backend: [py] 2026-12-11 10:17:49,307 INFO cockpit.backend: UART link worker started
+mvista.backend: [py] 2026-12-11 10:17:49,308 INFO cockpit.ble: BLE state=starting connected=False subscribed=False phone=-
+mvista.backend: [py] 2026-12-11 10:17:49,308 INFO cockpit.ble: bluetoothd present (:1.0)
+mvista.backend: BLE advertising connected false subscribed false  
+mvista.backend: BLE connected connected true subscribed false Pixel 8 
+mvista.backend: BLE ready connected true subscribed true Pixel 8 
+mvista.backend: [py] 2026-12-11 10:17:49,613 INFO cockpit.ble: GATT application registered on /org/bluez/hci0
+mvista.backend: [py] 2026-12-11 10:17:49,615 INFO cockpit.ble: advertising as 'MVistaPi' service=12345678-1234-5678-1234-56789abcdef0 (full packet)
+mvista.backend: [py] 2026-12-11 10:17:49,615 INFO cockpit.ble: BLE state=advertising connected=False subscribed=False phone=-
+mvista.backend: [py] 2026-12-11 10:17:49,619 INFO cockpit.ble: BLE state=connected connected=True subscribed=False phone=Pixel 8
+mvista.backend: [py] 2026-12-11 10:17:49,620 INFO cockpit.ble: vehicle notifications ENABLED by DC:A6:32:12:34:56
+mvista.backend: [py] 2026-12-11 10:17:49,620 INFO cockpit.ble: BLE state=ready connected=True subscribed=True phone=Pixel 8
+mvista.backend: [py] 2026-12-11 10:17:50,121 INFO cockpit.ble: navigation: active right 'Turn right' on 'Park Street' in 250 m, remaining 4800 m, eta 12 min
+mvista.backend: [py] 2026-12-11 10:17:50,121 INFO cockpit.ble: BLE state=ready connected=True subscribed=True phone=Pixel 8
+mvista.backend: BLE ready connected true subscribed true Pixel 8 
+mvista.backend: backend state: "stopping"
+mvista.backend: [py] 2026-12-11 10:17:55,784 INFO cockpit.uart: UART link worker stopped
+mvista.backend: [py] 2026-12-11 10:17:55,800 INFO cockpit.ble: BLE state=unavailable connected=False subscribed=False phone=Pixel 8 stopped
+mvista.backend: BLE unavailable connected false subscribed false Pixel 8 stopped
+mvista.backend: [py] 2026-12-11 10:17:56,001 INFO cockpit.backend: backend stopped
+mvista.backend: backend state: "stopped"
+
+PASS  [5_cockpit_arrived] backend advertising 'MVistaPi' via fake BlueZ (0.5s after app start)
+PASS  [ready_with_nav] BLE vehicle notification carries STM32 mock telemetry: {'type': 'vehicle_data', 'speed_kmh': 51.0, 'fuel_percent': 80.0, 'battery_voltage': 13.8, 'stm32_connected': True, 'stale': False}
+PASS  [5_cockpit_arrived] screenshot written (5_cockpit_arrived.png)
+--- app output [5_cockpit_arrived] ---
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
+mvista.backend: backend state: "starting"
+mvista.backend: starting: /usr/bin/python3.12 -u /home/claude/verify/mvista-c/build/backend/backend_service.py --link-factory mock_stm32_link:create
+mvista.backend: backend ready, pid 2758
+mvista.backend: backend state: "running"
+mvista.backend: STM32 telemetry CONNECTED
+mvista.backend: BLE starting connected false subscribed false  
+mvista.backend: [py] 2026-12-11 10:17:56,222 WARNING cockpit.backend: USING TEST LINK FACTORY mock_stm32_link:create - NOT REAL HARDWARE
+mvista.backend: [py] 2026-12-11 10:17:56,242 INFO cockpit.uart: UART link worker started (mock)
+mvista.backend: [py] 2026-12-11 10:17:56,242 INFO cockpit.backend: UART link worker started
+mvista.backend: [py] 2026-12-11 10:17:56,246 WARNING cockpit.backend: STM32 link CONNECTED
+mvista.backend: [py] 2026-12-11 10:17:56,247 INFO cockpit.ble: BLE state=starting connected=False subscribed=False phone=-
+mvista.backend: [py] 2026-12-11 10:17:56,247 INFO cockpit.ble: bluetoothd present (:1.0)
+mvista.backend: [py] 2026-12-11 10:17:56,553 INFO cockpit.ble: GATT application registered on /org/bluez/hci0
+mvista.backend: [py] 2026-12-11 10:17:56,554 INFO cockpit.ble: advertising as 'MVistaPi' service=12345678-1234-5678-1234-56789abcdef0 (full packet)
+mvista.backend: [py] 2026-12-11 10:17:56,554 INFO cockpit.ble: BLE state=advertising connected=False subscribed=False phone=-
+mvista.backend: BLE advertising connected false subscribed false  
+mvista.backend: [py] 2026-12-11 10:17:56,574 INFO cockpit.ble: BLE state=connected connected=True subscribed=False phone=Pixel 8
+mvista.backend: BLE connected connected true subscribed false Pixel 8 
+mvista.backend: [py] 2026-12-11 10:17:56,575 INFO cockpit.ble: vehicle notifications ENABLED by DC:A6:32:12:34:56
+mvista.backend: [py] 2026-12-11 10:17:56,575 INFO cockpit.ble: BLE state=ready connected=True subscribed=True phone=Pixel 8
+mvista.backend: BLE ready connected true subscribed true Pixel 8 
+mvista.backend: [py] 2026-12-11 10:17:57,076 INFO cockpit.ble: navigation: active right 'Turn right' on 'Park Street' in 250 m, remaining 4800 m, eta 12 min
+mvista.backend: [py] 2026-12-11 10:17:57,077 INFO cockpit.ble: BLE state=ready connected=True subscribed=True phone=Pixel 8
+mvista.backend: BLE ready connected true subscribed true Pixel 8 
+mvista.backend: [py] 2026-12-11 10:17:57,078 INFO cockpit.ble: navigation: arrived none 'You have arrived' on 'Park Street' in 0 m, remaining 0 m, eta 0 min
+mvista.backend: backend state: "stopping"
+mvista.backend: [py] 2026-12-11 10:18:02,790 INFO cockpit.uart: UART link worker stopped
+mvista.backend: [py] 2026-12-11 10:18:02,805 INFO cockpit.ble: BLE state=unavailable connected=False subscribed=False phone=Pixel 8 stopped
+mvista.backend: BLE unavailable connected false subscribed false Pixel 8 stopped
+mvista.backend: [py] 2026-12-11 10:18:03,006 INFO cockpit.backend: backend stopped
+mvista.backend: backend state: "stopped"
+
+PASS  [6_cockpit_phone_disconnected] backend advertising 'MVistaPi' via fake BlueZ (0.5s after app start)
+PASS  [ready_with_nav] BLE vehicle notification carries STM32 mock telemetry: {'type': 'vehicle_data', 'speed_kmh': 51.0, 'fuel_percent': 80.0, 'battery_voltage': 13.8, 'stm32_connected': True, 'stale': False}
+PASS  [6_cockpit_phone_disconnected] screenshot written (6_cockpit_phone_disconnected.png)
+--- app output [6_cockpit_phone_disconnected] ---
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
+mvista.backend: backend state: "starting"
+mvista.backend: starting: /usr/bin/python3.12 -u /home/claude/verify/mvista-c/build/backend/backend_service.py --link-factory mock_stm32_link:create
+mvista.backend: backend ready, pid 2775
+mvista.backend: backend state: "running"
+mvista.backend: BLE starting connected false subscribed false  
+mvista.backend: STM32 telemetry CONNECTED
+mvista.backend: [py] 2026-12-11 10:18:03,307 WARNING cockpit.backend: USING TEST LINK FACTORY mock_stm32_link:create - NOT REAL HARDWARE
+mvista.backend: [py] 2026-12-11 10:18:03,334 INFO cockpit.uart: UART link worker started (mock)
+mvista.backend: [py] 2026-12-11 10:18:03,334 INFO cockpit.backend: UART link worker started
+mvista.backend: [py] 2026-12-11 10:18:03,335 INFO cockpit.ble: BLE state=starting connected=False subscribed=False phone=-
+mvista.backend: [py] 2026-12-11 10:18:03,336 INFO cockpit.ble: bluetoothd present (:1.0)
+mvista.backend: [py] 2026-12-11 10:18:03,336 WARNING cockpit.backend: STM32 link CONNECTED
+mvista.backend: [py] 2026-12-11 10:18:03,642 INFO cockpit.ble: GATT application registered on /org/bluez/hci0
+mvista.backend: [py] 2026-12-11 10:18:03,644 INFO cockpit.ble: advertising as 'MVistaPi' service=12345678-1234-5678-1234-56789abcdef0 (full packet)
+mvista.backend: [py] 2026-12-11 10:18:03,644 INFO cockpit.ble: BLE state=advertising connected=False subscribed=False phone=-
+mvista.backend: BLE advertising connected false subscribed false  
+mvista.backend: BLE connected connected true subscribed false Pixel 8 
+mvista.backend: BLE ready connected true subscribed true Pixel 8 
+mvista.backend: [py] 2026-12-11 10:18:03,664 INFO cockpit.ble: BLE state=connected connected=True subscribed=False phone=Pixel 8
+mvista.backend: [py] 2026-12-11 10:18:03,665 INFO cockpit.ble: vehicle notifications ENABLED by DC:A6:32:12:34:56
+mvista.backend: [py] 2026-12-11 10:18:03,665 INFO cockpit.ble: BLE state=ready connected=True subscribed=True phone=Pixel 8
+mvista.backend: [py] 2026-12-11 10:18:04,166 INFO cockpit.ble: navigation: active right 'Turn right' on 'Park Street' in 250 m, remaining 4800 m, eta 12 min
+mvista.backend: [py] 2026-12-11 10:18:04,166 INFO cockpit.ble: BLE state=ready connected=True subscribed=True phone=Pixel 8
+mvista.backend: BLE ready connected true subscribed true Pixel 8 
+mvista.backend: [py] 2026-12-11 10:18:06,368 INFO cockpit.ble: phone DC:A6:32:12:34:56 disconnected
+mvista.backend: [py] 2026-12-11 10:18:06,368 INFO cockpit.ble: BLE state=disconnected connected=False subscribed=False phone=-
+mvista.backend: BLE disconnected connected false subscribed false  
+mvista.backend: [py] 2026-12-11 10:18:06,874 INFO cockpit.ble: advertising as 'MVistaPi' service=12345678-1234-5678-1234-56789abcdef0 (full packet)
+mvista.backend: [py] 2026-12-11 10:18:07,868 INFO cockpit.ble: BLE state=advertising connected=False subscribed=False phone=-
+mvista.backend: BLE advertising connected false subscribed false  
+mvista.backend: backend state: "stopping"
+mvista.backend: [py] 2026-12-11 10:18:10,785 INFO cockpit.uart: UART link worker stopped
+mvista.backend: [py] 2026-12-11 10:18:10,804 INFO cockpit.ble: BLE state=unavailable connected=False subscribed=False phone=- stopped
+mvista.backend: BLE unavailable connected false subscribed false  stopped
+mvista.backend: [py] 2026-12-11 10:18:11,005 INFO cockpit.backend: backend stopped
+mvista.backend: backend state: "stopped"
+
+
+RESULT: ALL CHECKS PASSED

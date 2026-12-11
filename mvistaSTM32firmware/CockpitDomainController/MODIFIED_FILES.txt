@@ -1,0 +1,21 @@
+STM32 project - SPI -> UART migration
+NEW:      App/{Inc,Src}/cdc_stream_parser.*, App/{Inc,Src}/uart_transport.*, Tools/build_cli.sh, Tests/host_uart/*,
+          Drivers/STM32F4xx_HAL_Driver/{Src/stm32f4xx_hal_uart.c,Inc/stm32f4xx_hal_uart.h} (from ST upstream),
+          UART_MIGRATION.md, UART_PI_SETUP.md
+REWRITTEN: App/{Inc,Src}/cdc_comm.*
+MODIFIED: App/Inc/app_config.h, Core/Src/{main,stm32f4xx_it,stm32f4xx_hal_msp}.c, Core/Inc/{main.h,stm32f4xx_hal_conf.h},
+          CockpitDomainController.ioc (hand-edited)
+DELETED:  Debug/ (stale generated makefiles), Tests/host_sim, SPI_NO_HANDSHAKE.md, build_cli/
+UNCHANGED: App/Src/cdc_protocol.*, vehicle_state.*, cdc_sim.*, cdc_diag.*
+
+Revision 2: transport moved from USART2 (PA2/PA3, DMA1) to USART1 (PA9 TX / PA10 RX, APB2 84 MHz,
+DMA2 Stream2 RX circular + Stream7 TX, Ch4). Touched: Core/Src/{main,stm32f4xx_it,stm32f4xx_hal_msp}.c, Core/Inc/main.h,
+App/Inc/{app_config,cdc_comm,uart_transport}.h, App/Src/{uart_transport,cdc_comm}.c, Tests/host_uart/*, .ioc, UART_MIGRATION.md.
+
+ADC extension (battery on PA0 / fuel on PA1, ADC1):
+NEW:      App/Inc/{cdc_adc,vehicle_adc}.h, App/Src/{cdc_adc,vehicle_adc}.c, ADC_INTEGRATION.md, Tests/host_adc/*,
+          Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c, stm32f4xx_hal_adc_ex.c,
+          Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_adc.h, stm32f4xx_hal_adc_ex.h, stm32f4xx_ll_adc.h   (ST upstream v1.8.3)
+MODIFIED: App/Inc/app_config.h, App/Inc/vehicle_state.h, App/Src/vehicle_state.c, Core/Inc/main.h, Core/Inc/stm32f4xx_hal_conf.h,
+          Core/Src/main.c, Core/Src/stm32f4xx_hal_msp.c, CockpitDomainController.ioc (hand-edited), MODIFIED_FILES.txt
+UNCHANGED: cdc_protocol.*, cdc_comm.*, uart_transport.*, cdc_stream_parser.*, cdc_sim.*, cdc_diag.*, stm32f4xx_it.c, FreeRTOSConfig.h, Pi side

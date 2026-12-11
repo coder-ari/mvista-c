@@ -1,0 +1,6 @@
+../App/Src/vehicle_adc.c:33:13:read_channel	48	static
+../App/Src/vehicle_adc.c:57:13:publish_failsafe	8	static
+../App/Src/vehicle_adc.c:63:13:adc_cycle	24	static
+../App/Src/vehicle_adc.c:88:6:vehicle_adc_init	16	static
+../App/Src/vehicle_adc.c:103:6:vehicle_adc_get_status	24	static
+../App/Src/vehicle_adc.c:110:6:vehicle_adc_task	24	static

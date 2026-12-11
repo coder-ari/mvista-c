@@ -1,0 +1,4 @@
+../App/Src/cdc_diag.c:24:6:diag_register_task	2
+../App/Src/cdc_diag.c:29:6:diag_get_cached	1
+../App/Src/cdc_diag.c:38:6:diagnostics_task	5
+../App/Src/cdc_diag.c:62:6:heartbeat_task	2

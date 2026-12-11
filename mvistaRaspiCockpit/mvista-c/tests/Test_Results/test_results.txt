@@ -1,0 +1,314 @@
+MVISTA-C integration - test run 2026-12-11T04:45:58Z
+Host: Linux 6.18.44-fc-v1523 x86_64  Python: Python 3.13.18  Qt: Using Qt version 6.4.2 in /usr/lib/x86_64-linux-gnu
+BLE interpreter (dbus-python+PyGObject): /usr/bin/python3.12
+NOTE: no STM32 / UART / Bluetooth hardware used. STM32 = TEST-ONLY mock (tests/python/mock_stm32_link.py); BlueZ + phone = TEST-ONLY fake (tests/python/fake_bluez.py).
+
+== Python tests (protocol, UART, backend) ==
+test_all_telltale_bits (test_protocol.BitmapTests.test_all_telltale_bits) ... ok
+test_all_warning_bits (test_protocol.BitmapTests.test_all_warning_bits) ... ok
+test_bits_are_distinct (test_protocol.BitmapTests.test_bits_are_distinct) ... ok
+test_dashboard_without_data_is_safe (test_protocol.BitmapTests.test_dashboard_without_data_is_safe) ... ok
+test_gear_names (test_protocol.BitmapTests.test_gear_names) ... ok
+test_snapshot_helpers_and_dashboard (test_protocol.BitmapTests.test_snapshot_helpers_and_dashboard) ... ok
+test_incremental (test_protocol.CrcTests.test_incremental) ... ok
+test_known_vectors (test_protocol.CrcTests.test_known_vectors) ... ok
+test_matches_zlib (test_protocol.CrcTests.test_matches_zlib) ... ok
+test_idle_bus_patterns_rejected (test_protocol.DecodeTests.test_idle_bus_patterns_rejected) ... ok
+test_invalid_crc (test_protocol.DecodeTests.test_invalid_crc) ... ok
+test_invalid_magic (test_protocol.DecodeTests.test_invalid_magic) ... ok
+test_invalid_payload_length (test_protocol.DecodeTests.test_invalid_payload_length) ... ok
+test_invalid_version (test_protocol.DecodeTests.test_invalid_version) ... ok
+test_max_payload_ok (test_protocol.DecodeTests.test_max_payload_ok) ... ok
+test_valid (test_protocol.DecodeTests.test_valid) ... ok
+test_wrong_frame_size (test_protocol.DecodeTests.test_wrong_frame_size) ... ok
+test_golden_frames_decode (test_protocol.GoldenTests.test_golden_frames_decode) ... ok
+test_header_bytes (test_protocol.HeaderTests.test_header_bytes) ... ok
+test_padding_is_zero (test_protocol.HeaderTests.test_padding_is_zero) ... ok
+test_sizes (test_protocol.HeaderTests.test_sizes) ... ok
+test_duplicate_and_out_of_order (test_protocol.MonitorTests.test_duplicate_and_out_of_order) ... ok
+test_first_frame_with_boot_flag_is_not_a_reset (test_protocol.MonitorTests.test_first_frame_with_boot_flag_is_not_a_reset) ... ok
+test_rate_and_error_status (test_protocol.MonitorTests.test_rate_and_error_status) ... ok
+test_reset_by_boot_flag (test_protocol.MonitorTests.test_reset_by_boot_flag) ... ok
+test_reset_by_timestamp_regression (test_protocol.MonitorTests.test_reset_by_timestamp_regression) ... ok
+test_sequence_gap (test_protocol.MonitorTests.test_sequence_gap) ... ok
+test_sequence_ok_and_wrap (test_protocol.MonitorTests.test_sequence_ok_and_wrap) ... ok
+test_timeout_and_recovery (test_protocol.MonitorTests.test_timeout_and_recovery) ... ok
+test_command_builders (test_protocol.PayloadTests.test_command_builders) ... ok
+test_roundtrips (test_protocol.PayloadTests.test_roundtrips) ... ok
+test_short_payload_rejected (test_protocol.PayloadTests.test_short_payload_rejected) ... ok
+test_sizes (test_protocol.PayloadTests.test_sizes) ... ok
+test_telemetry_layout (test_protocol.PayloadTests.test_telemetry_layout) ... ok
+test_disconnect_detected_and_reconnected_with_callbacks (test_uart_link.DriverTests.test_disconnect_detected_and_reconnected_with_callbacks) ... UART failure: unplugged
+re-open failed (not there); retry in 0.25 s
+re-open failed (not there); retry in 0.50 s
+UART re-connected (reconnect #1)
+ok
+test_rx_thread_delivers_bytes_tx_thread_writes_frames_in_order (test_uart_link.DriverTests.test_rx_thread_delivers_bytes_tx_thread_writes_frames_in_order) ... ok
+test_send_refused_while_disconnected (test_uart_link.DriverTests.test_send_refused_while_disconnected) ... ok
+test_tx_queue_overflow_is_counted_not_blocking (test_uart_link.DriverTests.test_tx_queue_overflow_is_counted_not_blocking) ... ok
+test_default_configuration_921600_8n1_no_flow_control_exclusive (test_uart_link.SerialLinkTests.test_default_configuration_921600_8n1_no_flow_control_exclusive) ... ok
+test_open_failure_raises_uart_io_error (test_uart_link.SerialLinkTests.test_open_failure_raises_uart_io_error) ... ok
+test_read_error_and_closed_port_raise (test_uart_link.SerialLinkTests.test_read_error_and_closed_port_raise) ... ok
+test_read_returns_all_available_bytes_and_empty_on_timeout (test_uart_link.SerialLinkTests.test_read_returns_all_available_bytes_and_empty_on_timeout) ... ok
+test_arbitrary_chunking_many_frames (test_uart_link.StreamDecoderTests.test_arbitrary_chunking_many_frames) ... ok
+test_crc_implementation_matches_zlib (test_uart_link.StreamDecoderTests.test_crc_implementation_matches_zlib) ... ok
+test_incorrect_crc_rejected_then_recovers (test_uart_link.StreamDecoderTests.test_incorrect_crc_rejected_then_recovers) ... ok
+test_invalid_length (test_uart_link.StreamDecoderTests.test_invalid_length) ... ok
+test_invalid_magic_is_noise (test_uart_link.StreamDecoderTests.test_invalid_magic_is_noise) ... ok
+test_invalid_version (test_uart_link.StreamDecoderTests.test_invalid_version) ... ok
+test_partial_frame_followed_by_complete_frames (test_uart_link.StreamDecoderTests.test_partial_frame_followed_by_complete_frames) ... ok
+test_pending_reset (test_uart_link.StreamDecoderTests.test_pending_reset) ... ok
+test_random_noise_between_frames_including_magic_bytes (test_uart_link.StreamDecoderTests.test_random_noise_between_frames_including_magic_bytes) ... ok
+test_sequence_errors_are_detected_by_the_monitor (test_uart_link.StreamDecoderTests.test_sequence_errors_are_detected_by_the_monitor) ... ok
+test_valid_frame_whole_and_byte_by_byte (test_uart_link.StreamDecoderTests.test_valid_frame_whole_and_byte_by_byte) ... ok
+test_command_acknowledged (test_uart_link.WorkerTests.test_command_acknowledged) ... ok
+test_command_gives_up_after_max_attempts (test_uart_link.WorkerTests.test_command_gives_up_after_max_attempts) ... no ACK for start, retry 2
+no ACK for start, retry 3
+command start not acknowledged
+ok
+test_link_loss_and_recovery_are_reported (test_uart_link.WorkerTests.test_link_loss_and_recovery_are_reported) ... no valid frame from STM32 for 0.51 s (1 consecutive timeouts)
+ok
+test_serial_disconnect_reconnects_and_resends (test_uart_link.WorkerTests.test_serial_disconnect_reconnects_and_resends) ... UART failure: unplugged
+UART re-connected (reconnect #1)
+ok
+test_stm32_reset_detected_and_inflight_command_resent (test_uart_link.WorkerTests.test_stm32_reset_detected_and_inflight_command_resent) ... STM32 RESET detected (seq=27, ts=20 ms)
+ok
+test_telemetry_flows_without_any_polling_and_heartbeat_keeps_going (test_uart_link.WorkerTests.test_telemetry_flows_without_any_polling_and_heartbeat_keeps_going) ... ok
+test_unacknowledged_command_is_retried_then_succeeds (test_uart_link.WorkerTests.test_unacknowledged_command_is_retried_then_succeeds) ... no ACK for start, retry 2
+ok
+test_bitmaps (test_backend_service.MessageBuilderTests.test_bitmaps) ... ok
+test_conversions (test_backend_service.MessageBuilderTests.test_conversions) ... ok
+test_gear_labels (test_backend_service.MessageBuilderTests.test_gear_labels) ... ok
+test_messages_are_strict_json (test_backend_service.MessageBuilderTests.test_messages_are_strict_json) ... ok
+test_telltale_status_is_fallback_source (test_backend_service.MessageBuilderTests.test_telltale_status_is_fallback_source) ... ok
+test_vehicle_state_listeners (test_backend_service.MessageBuilderTests.test_vehicle_state_listeners) ... ok
+test_commands_ack_and_effect (test_backend_service.ServiceProcessTests.test_commands_ack_and_effect) ... ok
+test_link_unavailable_reported_without_crash (test_backend_service.ServiceProcessTests.test_link_unavailable_reported_without_crash) ... ok
+test_real_link_without_uart_device (test_backend_service.ServiceProcessTests.test_real_link_without_uart_device)
+No mock: this PC has no /dev/ttyAMA0 -> the real SerialLink fails to open and is reported, not crashed. ... ok
+test_rejected_and_invalid_input_do_not_kill_service (test_backend_service.ServiceProcessTests.test_rejected_and_invalid_input_do_not_kill_service) ... ok
+test_start_stream_and_clean_shutdown (test_backend_service.ServiceProcessTests.test_start_stream_and_clean_shutdown) ... ok
+test_stdin_eof_triggers_clean_shutdown (test_backend_service.ServiceProcessTests.test_stdin_eof_triggers_clean_shutdown) ... ok
+test_stdout_only_json_even_if_libraries_print (test_backend_service.ServiceProcessTests.test_stdout_only_json_even_if_libraries_print) ... ok
+test_stm32_loss_and_recovery (test_backend_service.ServiceProcessTests.test_stm32_loss_and_recovery) ... ok
+
+----------------------------------------------------------------------
+Ran 74 tests in 8.296s
+
+OK
+
+== BLE python tests (simulated BlueZ) ==
+test_table (test_ble_protocol.IconTests.test_table) ... ok
+test_vocabulary_is_closed (test_ble_protocol.IconTests.test_vocabulary_is_closed) ... ok
+test_arrived (test_ble_protocol.NavigationParseTests.test_arrived) ... ok
+test_floats_are_rounded (test_ble_protocol.NavigationParseTests.test_floats_are_rounded) ... ok
+test_full_message (test_ble_protocol.NavigationParseTests.test_full_message) ... ok
+test_idle_clears_navigation (test_ble_protocol.NavigationParseTests.test_idle_clears_navigation) ... ok
+test_minimal_message_and_icon_derivation (test_ble_protocol.NavigationParseTests.test_minimal_message_and_icon_derivation) ... ok
+test_rejections (test_ble_protocol.NavigationParseTests.test_rejections) ... ok
+test_text_is_sanitised_and_truncated (test_ble_protocol.NavigationParseTests.test_text_is_sanitised_and_truncated) ... ok
+test_too_long_message_wording (test_ble_protocol.NavigationParseTests.test_too_long_message_wording) ... ok
+test_unicode_road_names (test_ble_protocol.NavigationParseTests.test_unicode_road_names) ... ok
+test_first_offer_is_sent_immediately_then_rate_limited (test_ble_protocol.NotifierTests.test_first_offer_is_sent_immediately_then_rate_limited) ... ok
+test_keepalive (test_ble_protocol.NotifierTests.test_keepalive) ... ok
+test_nothing_until_offered (test_ble_protocol.NotifierTests.test_nothing_until_offered) ... ok
+test_only_the_newest_value_is_kept (test_ble_protocol.NotifierTests.test_only_the_newest_value_is_kept) ... ok
+test_rate_over_ten_seconds_at_50hz_input (test_ble_protocol.NotifierTests.test_rate_over_ten_seconds_at_50hz_input) ... ok
+test_reset_resends_current_state (test_ble_protocol.NotifierTests.test_reset_resends_current_state) ... ok
+test_uuids_match_the_android_client (test_ble_protocol.UuidTests.test_uuids_match_the_android_client) ... ok
+test_disconnected_never_replays_old_values (test_ble_protocol.VehiclePayloadTests.test_disconnected_never_replays_old_values) ... ok
+test_live_payload_comes_from_telemetry (test_ble_protocol.VehiclePayloadTests.test_live_payload_comes_from_telemetry) ... ok
+test_no_telemetry_is_stale (test_ble_protocol.VehiclePayloadTests.test_no_telemetry_is_stale) ... ok
+test_payload_fits_the_mtu_we_require (test_ble_protocol.VehiclePayloadTests.test_payload_fits_the_mtu_we_require) ... ok
+dbus-daemon[1697]: [session uid=0 pid=1697] org.freedesktop.DBus.Error.AccessDenied: Failed to set fd limit to 65536: Operation not permitted
+test_null_server_reports_disabled (test_ble_server.NoDbusTests.test_null_server_reports_disabled) ... ok
+test_advertisement_falls_back_to_smaller_packets (test_ble_server.ServerTests.test_advertisement_falls_back_to_smaller_packets) ... advertisement rejected (org.bluez.Error.InvalidArguments: Invalid advertisement (test: rejected)) - retrying with a smaller packet
+advertisement rejected (org.bluez.Error.InvalidArguments: Invalid advertisement (test: rejected)) - retrying with a smaller packet
+ok
+test_bad_values_are_rejected_not_forwarded (test_ble_server.ServerTests.test_bad_values_are_rejected_not_forwarded) ... ble_invalid_navigation: invalid icon 'rocket' (b'{"type":"navigation","instruction":"Turn left","maneuver_typ')
+ble_invalid_navigation: field 'distance_to_maneuver_m' out of range (0..40000000) (b'{"type":"navigation","instruction":"Turn left","maneuver_typ')
+ble_invalid_navigation: field 'instruction' is empty (b'{"type":"navigation","instruction":"","maneuver_type":"turn"')
+ble_invalid_navigation: unexpected message type 'vehicle_data' (b'{"type":"vehicle_data"}')
+ok
+test_clean_shutdown_unregisters_everything (test_ble_server.ServerTests.test_clean_shutdown_unregisters_everything) ... ok
+test_connect_then_subscribe_states (test_ble_server.ServerTests.test_connect_then_subscribe_states) ... ok
+test_disconnect_reports_disconnected_and_readvertises (test_ble_server.ServerTests.test_disconnect_reports_disconnected_and_readvertises) ... ok
+test_disconnect_when_bluez_also_sends_stopnotify (test_ble_server.ServerTests.test_disconnect_when_bluez_also_sends_stopnotify) ... ok
+test_gatt_object_tree_has_exact_uuids_and_flags (test_ble_server.ServerTests.test_gatt_object_tree_has_exact_uuids_and_flags) ... ok
+test_invalid_json_is_rejected_with_a_gatt_error_and_reported (test_ble_server.ServerTests.test_invalid_json_is_rejected_with_a_gatt_error_and_reported) ... ble_invalid_navigation: invalid JSON: Expecting property name enclosed in double quotes: line 1 column 2 (char 1) (b'{not json')
+ok
+test_navigation_write_binds_the_phone_without_a_connected_signal (test_ble_server.ServerTests.test_navigation_write_binds_the_phone_without_a_connected_signal)
+BlueZ passes options['device'] with every write: that alone identifies the phone. ... ok
+test_no_notifications_before_subscription (test_ble_server.ServerTests.test_no_notifications_before_subscription) ... ok
+test_notification_carries_the_published_values (test_ble_server.ServerTests.test_notification_carries_the_published_values) ... ok
+test_notification_rate_is_limited (test_ble_server.ServerTests.test_notification_rate_is_limited) ... ok
+test_oversized_write_is_rejected_with_invalid_value_length (test_ble_server.ServerTests.test_oversized_write_is_rejected_with_invalid_value_length) ... ble_invalid_navigation: payload too long (700 bytes) (b'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx')
+ok
+test_read_before_any_data_is_stale (test_ble_server.ServerTests.test_read_before_any_data_is_stale) ... ok
+test_read_returns_latest_values (test_ble_server.ServerTests.test_read_returns_latest_values) ... ok
+test_reconnect_resubscribes_and_gets_current_state_immediately (test_ble_server.ServerTests.test_reconnect_resubscribes_and_gets_current_state_immediately) ... ok
+test_registers_gatt_application_and_advertises (test_ble_server.ServerTests.test_registers_gatt_application_and_advertises) ... ok
+test_second_central_does_not_steal_the_phone (test_ble_server.ServerTests.test_second_central_does_not_steal_the_phone) ... ok
+test_small_mtu_never_sends_truncated_json (test_ble_server.ServerTests.test_small_mtu_never_sends_truncated_json) ... ble_mtu_too_small: ATT MTU 23 too small for vehicle data (120 B): not notifying
+ok
+test_stale_marker_is_notified_when_stm32_goes_away (test_ble_server.ServerTests.test_stale_marker_is_notified_when_stm32_goes_away) ... ok
+test_status_events_are_emitted_in_order (test_ble_server.ServerTests.test_status_events_are_emitted_in_order) ... ok
+test_stop_is_idempotent (test_ble_server.ServerTests.test_stop_is_idempotent) ... ok
+test_stop_right_after_start_does_not_hang (test_ble_server.ServerTests.test_stop_right_after_start_does_not_hang) ... ok
+test_survives_bluetoothd_restart (test_ble_server.ServerTests.test_survives_bluetoothd_restart) ... bluetoothd is not running
+ok
+test_unavailable_when_bluez_is_not_running_then_recovers (test_ble_server.ServerTests.test_unavailable_when_bluez_is_not_running_then_recovers) ... bluetoothd is not running
+ok
+test_unsubscribe_leaves_connected (test_ble_server.ServerTests.test_unsubscribe_leaves_connected) ... ok
+test_valid_navigation_write_reaches_the_backend_queue (test_ble_server.ServerTests.test_valid_navigation_write_reaches_the_backend_queue) ... ok
+test_write_without_response_is_accepted (test_ble_server.ServerTests.test_write_without_response_is_accepted) ... ok
+dbus-daemon[1838]: [session uid=0 pid=1838] org.freedesktop.DBus.Error.AccessDenied: Failed to set fd limit to 65536: Operation not permitted
+test_full_flow_pairing_vehicle_data_and_navigation (test_ble_backend.BackendBleTests.test_full_flow_pairing_vehicle_data_and_navigation) ... ok
+test_no_stm32_means_stale_from_the_start (test_ble_backend.BackendBleTests.test_no_stm32_means_stale_from_the_start)
+A backend whose UART never delivers telemetry must never present values as live over BLE. ... ok
+test_shutdown_unregisters_with_bluez_and_reports_stopped (test_ble_backend.BackendBleTests.test_shutdown_unregisters_with_bluez_and_reports_stopped) ... ok
+test_stm32_unplugged_is_reported_as_stale_over_ble (test_ble_backend.BackendBleTests.test_stm32_unplugged_is_reported_as_stale_over_ble)
+Live values first, then the STM32 goes silent (mute file = 'cable unplugged'): BLE must say stale, not replay. ... ok
+test_missing_dbus_degrades_to_unavailable_not_a_crash (test_ble_backend.NoBleTests.test_missing_dbus_degrades_to_unavailable_not_a_crash) ... skipped 'only meaningful without a system bus'
+test_no_ble_flag_reports_disabled_and_uart_still_works (test_ble_backend.NoBleTests.test_no_ble_flag_reports_disabled_and_uart_still_works) ... ok
+
+----------------------------------------------------------------------
+Ran 57 tests in 28.415s
+
+OK (skipped=1)
+
+== Qt tests (ctest) ==
+Test project /home/claude/verify/mvista-c/build
+    Start 1: tst_model_mapping
+1/5 Test #1: tst_model_mapping ................   Passed    0.31 sec
+    Start 2: tst_json_parser
+2/5 Test #2: tst_json_parser ..................   Passed    0.02 sec
+    Start 3: tst_source_exclusivity
+3/5 Test #3: tst_source_exclusivity ...........   Passed    0.67 sec
+    Start 4: tst_backend_process
+4/5 Test #4: tst_backend_process ..............   Passed    7.68 sec
+    Start 5: tst_ble_navigation
+5/5 Test #5: tst_ble_navigation ...............   Passed    2.18 sec
+
+100% tests passed, 0 tests failed out of 5
+
+Total Test time (real) =  10.86 sec
+-- tst_model_mapping
+PASS   : TstModelMapping::initTestCase()
+PASS   : TstModelMapping::conversions()
+PASS   : TstModelMapping::gearMapping(P)
+PASS   : TstModelMapping::gearMapping(R)
+PASS   : TstModelMapping::gearMapping(N)
+PASS   : TstModelMapping::gearMapping(1)
+PASS   : TstModelMapping::gearMapping(2)
+PASS   : TstModelMapping::gearMapping(3)
+PASS   : TstModelMapping::gearMapping(4)
+PASS   : TstModelMapping::gearMapping(5)
+PASS   : TstModelMapping::gearMapping(6)
+PASS   : TstModelMapping::gearMapping(invalid 9)
+PASS   : TstModelMapping::gearMapping(invalid -1)
+PASS   : TstModelMapping::legacySimulatorGearSetterStillWorks()
+PASS   : TstModelMapping::gearSignalEmitted()
+PASS   : TstModelMapping::telltaleBits()
+PASS   : TstModelMapping::warningBits()
+PASS   : TstModelMapping::lowFuelUsesStm32BitNotLocalThreshold()
+PASS   : TstModelMapping::blinkPhaseHeldSoReceivedLitStateDecides()
+PASS   : TstModelMapping::unsupportedSignalsAreNotInvented()
+PASS   : TstModelMapping::disconnectClearsLiveData()
+PASS   : TstModelMapping::spiUnavailableStatus()
+PASS   : TstModelMapping::nonNominalRangesAreClamped()
+PASS   : TstModelMapping::cleanupTestCase()
+Totals: 24 passed, 0 failed, 0 skipped, 0 blacklisted, 5ms
+-- tst_json_parser
+PASS   : TstJsonParser::initTestCase()
+PASS   : TstJsonParser::validTelemetryAccepted()
+PASS   : TstJsonParser::invalidJsonRejected(garbage)
+PASS   : TstJsonParser::invalidJsonRejected(truncated)
+PASS   : TstJsonParser::invalidJsonRejected(array)
+PASS   : TstJsonParser::invalidJsonRejected(scalar)
+PASS   : TstJsonParser::invalidJsonRejected(empty object)
+PASS   : TstJsonParser::invalidJsonRejected(type not string)
+PASS   : TstJsonParser::invalidJsonRejected(unknown type)
+PASS   : TstJsonParser::invalidJsonRejected(binary)
+PASS   : TstJsonParser::missingOrWrongTypedFieldsRejected(speed string)
+PASS   : TstJsonParser::missingOrWrongTypedFieldsRejected(rpm null)
+PASS   : TstJsonParser::missingOrWrongTypedFieldsRejected(gear string)
+PASS   : TstJsonParser::missingOrWrongTypedFieldsRejected(left int)
+PASS   : TstJsonParser::missingOrWrongTypedFieldsRejected(connected str)
+PASS   : TstJsonParser::missingOrWrongTypedFieldsRejected(hazard int)
+PASS   : TstJsonParser::missingOrWrongTypedFieldsRejected(battery bool)
+PASS   : TstJsonParser::missingRequiredFieldRejected()
+PASS   : TstJsonParser::optionalFieldsMayBeMissing()
+PASS   : TstJsonParser::parserKeepsWorkingAfterBadLines()
+PASS   : TstJsonParser::statusAndCommandMessages()
+PASS   : TstJsonParser::sendCommandWithoutBackendReturnsZero()
+PASS   : TstJsonParser::cleanupTestCase()
+Totals: 23 passed, 0 failed, 0 skipped, 0 blacklisted, 5ms
+-- tst_source_exclusivity
+PASS   : TstSourceExclusivity::initTestCase()
+PASS   : TstSourceExclusivity::modeParsing()
+PASS   : TstSourceExclusivity::demoModeRunsSimulatorAndNeverStartsBackend()
+PASS   : TstSourceExclusivity::hardwareModeDoesNotStartSimulatorAndBlocksItsWrites()
+PASS   : TstSourceExclusivity::noSilentFallbackToSimulatorWhenBackendDies()
+PASS   : TstSourceExclusivity::switchingToDemoRequiresExplicitActivation()
+PASS   : TstSourceExclusivity::cleanupTestCase()
+Totals: 7 passed, 0 failed, 0 skipped, 0 blacklisted, 654ms
+-- tst_backend_process
+PASS   : TstBackendProcess::initTestCase()
+PASS   : TstBackendProcess::startsPublishesAndMapsToModel()
+PASS   : TstBackendProcess::commandsReachTheStmAndChangeTheHmi()
+PASS   : TstBackendProcess::hazardFollowsReceivedLitStateOnly()
+PASS   : TstBackendProcess::stm32DisconnectAndRecovery()
+PASS   : TstBackendProcess::backendCrashIsDetectedAndRestartedWithBackoff()
+PASS   : TstBackendProcess::restartLimitStopsTheLoop()
+PASS   : TstBackendProcess::configErrorExitCodeIsNotRetried()
+PASS   : TstBackendProcess::spiUnavailableIsReportedAndBackendStaysAlive()
+PASS   : TstBackendProcess::garbageOnStdoutIsCountedAndValidMessagesStillApplied()
+PASS   : TstBackendProcess::hungBackendIsKilledByWatchdogAndRestarted()
+PASS   : TstBackendProcess::stopShutsDownCleanlyAndQuickly()
+PASS   : TstBackendProcess::missingScriptIsReported()
+PASS   : TstBackendProcess::cleanupTestCase()
+Totals: 14 passed, 0 failed, 0 skipped, 0 blacklisted, 7630ms
+-- tst_ble_navigation
+PASS   : TstBleNavigation::initTestCase()
+PASS   : TstBleNavigation::hardwareModeStartsWithNoNavigationAndPairingRequired()
+PASS   : TstBleNavigation::noBleFlagMeansNoPairingScreen()
+PASS   : TstBleNavigation::bleStateMachineIsMirroredExactly()
+PASS   : TstBleNavigation::inconsistentReadyFlagIsNotTrusted()
+PASS   : TstBleNavigation::unavailableCarriesTheReason()
+PASS   : TstBleNavigation::navigationUpdatesEveryPanelProperty()
+PASS   : TstBleNavigation::iconVocabularyIsClosed()
+PASS   : TstBleNavigation::arrivedAndIdle()
+PASS   : TstBleNavigation::malformedNavigationIsCountedAndIgnored()
+PASS   : TstBleNavigation::phoneLossClearsNavigationButNotStm32Data()
+PASS   : TstBleNavigation::stm32LossDoesNotClearNavigationOrBle()
+PASS   : TstBleNavigation::backendStopResetsPhoneLink()
+PASS   : TstBleNavigation::cleanupTestCase()
+Totals: 14 passed, 0 failed, 0 skipped, 0 blacklisted, 2179ms
+
+== End-to-end: real Qt app + backend + BLE server + fake BlueZ (screenshots in /home/claude/verify/mvista-c/tests/Test_Results/e2e) ==
+build=/home/claude/verify/mvista-c/build python=/usr/bin/python3.12
+dbus-daemon[2683]: [session uid=0 pid=2683] org.freedesktop.DBus.Error.AccessDenied: Failed to set fd limit to 65536: Operation not permitted
+PASS  [1_pairing_waiting] backend advertising 'MVistaPi' via fake BlueZ (1.2s after app start)
+PASS  [1_pairing_waiting] screenshot written (1_pairing_waiting.png)
+dbus-daemon[2700]: [session uid=0 pid=2700] org.freedesktop.DBus.Error.AccessDenied: Failed to set fd limit to 65536: Operation not permitted
+PASS  [2_pairing_phone_connected] backend advertising 'MVistaPi' via fake BlueZ (0.5s after app start)
+PASS  [2_pairing_phone_connected] screenshot written (2_pairing_phone_connected.png)
+dbus-daemon[2717]: [session uid=0 pid=2717] org.freedesktop.DBus.Error.AccessDenied: Failed to set fd limit to 65536: Operation not permitted
+PASS  [3_cockpit_waiting_for_navigation] backend advertising 'MVistaPi' via fake BlueZ (0.5s after app start)
+PASS  [3_cockpit_waiting_for_navigation] screenshot written (3_cockpit_waiting_for_navigation.png)
+dbus-daemon[2734]: [session uid=0 pid=2734] org.freedesktop.DBus.Error.AccessDenied: Failed to set fd limit to 65536: Operation not permitted
+PASS  [4_cockpit_live_navigation] backend advertising 'MVistaPi' via fake BlueZ (0.5s after app start)
+PASS  [ready_with_nav] BLE vehicle notification carries STM32 mock telemetry: {'type': 'vehicle_data', 'speed_kmh': 51.0, 'fuel_percent': 80.0, 'battery_voltage': 13.8, 'stm32_connected': True, 'stale': False}
+PASS  [4_cockpit_live_navigation] screenshot written (4_cockpit_live_navigation.png)
+dbus-daemon[2751]: [session uid=0 pid=2751] org.freedesktop.DBus.Error.AccessDenied: Failed to set fd limit to 65536: Operation not permitted
+PASS  [5_cockpit_arrived] backend advertising 'MVistaPi' via fake BlueZ (0.5s after app start)
+PASS  [ready_with_nav] BLE vehicle notification carries STM32 mock telemetry: {'type': 'vehicle_data', 'speed_kmh': 51.0, 'fuel_percent': 80.0, 'battery_voltage': 13.8, 'stm32_connected': True, 'stale': False}
+PASS  [5_cockpit_arrived] screenshot written (5_cockpit_arrived.png)
+dbus-daemon[2768]: [session uid=0 pid=2768] org.freedesktop.DBus.Error.AccessDenied: Failed to set fd limit to 65536: Operation not permitted
+PASS  [6_cockpit_phone_disconnected] backend advertising 'MVistaPi' via fake BlueZ (0.5s after app start)
+PASS  [ready_with_nav] BLE vehicle notification carries STM32 mock telemetry: {'type': 'vehicle_data', 'speed_kmh': 51.0, 'fuel_percent': 80.0, 'battery_voltage': 13.8, 'stm32_connected': True, 'stale': False}
+PASS  [6_cockpit_phone_disconnected] screenshot written (6_cockpit_phone_disconnected.png)
+
+RESULT: ALL CHECKS PASSED
+OVERALL: PASS

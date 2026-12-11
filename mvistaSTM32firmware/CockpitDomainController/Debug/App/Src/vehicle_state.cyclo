@@ -1,0 +1,9 @@
+../App/Src/vehicle_state.c:28:6:vs_init	6
+../App/Src/vehicle_state.c:51:6:vs_get	1
+../App/Src/vehicle_state.c:58:6:vs_post_command	1
+../App/Src/vehicle_state.c:63:6:vs_set_adc_measurements	1
+../App/Src/vehicle_state.c:71:6:vs_set_telltales	4
+../App/Src/vehicle_state.c:87:6:vehicle_sim_task	6
+../App/Src/vehicle_state.c:114:13:handle_veh_command	5
+../App/Src/vehicle_state.c:130:6:vehicle_state_task	5
+../App/Src/vehicle_state.c:168:6:telltale_task	35

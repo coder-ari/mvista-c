@@ -1,0 +1,6 @@
+../App/Src/vehicle_adc.c:33:13:read_channel	7
+../App/Src/vehicle_adc.c:57:13:publish_failsafe	1
+../App/Src/vehicle_adc.c:63:13:adc_cycle	7
+../App/Src/vehicle_adc.c:88:6:vehicle_adc_init	2
+../App/Src/vehicle_adc.c:103:6:vehicle_adc_get_status	1
+../App/Src/vehicle_adc.c:110:6:vehicle_adc_task	3

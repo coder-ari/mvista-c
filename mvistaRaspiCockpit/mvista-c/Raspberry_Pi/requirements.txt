@@ -1,0 +1,5 @@
+# Raspberry Pi OS (Bookworm) - preferred: install from apt:
+#   sudo apt install python3-spidev
+# pip alternative (inside a venv created with --system-site-packages):
+spidev>=3.6
+# No GPIO libraries are needed: the SPI link has no DATA_READY / HOST_REQUEST handshake lines.
